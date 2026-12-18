@@ -38,3 +38,10 @@ npm run dev
 - `npm run api`: Run only `json-server --port 3001 db.json`
 - `npm run build`: Production build (`dist/`)
 - `npm run lint`: Run `oxlint`
+
+## Contributing
+
+Branch naming, pull-request rules and the PR template live in
+`.github/CONTRIBUTING.md` and `.github/pull_request_template.md`.
+`main` is protected: create a feature branch, run `npm run lint` and
+`npm run build`, then open a pull request for review.
